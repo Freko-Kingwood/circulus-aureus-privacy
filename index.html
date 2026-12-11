@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b0f1f">
+  <title>Circulus Aureus | Privacy Policy</title>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --burgundy: #4b0f1f;
+      --text: #f5efe5;
+      --muted: #c9b9b5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: radial-gradient(
+        ellipse at top,
+        #65182e,
+        #260810 65%,
+        #160409
+      );
+      color: var(--text);
+      font-family: Georgia, serif;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 65px 20px 35px;
+    }
+
+    .emblem {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 25px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-size: 30px;
+      box-shadow: 0 0 30px #d4af3720;
+    }
+
+    h1 {
+      color: var(--gold);
+      font-size: clamp(30px, 6vw, 48px);
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin: 0;
+    }
+
+    .motto {
+      color: var(--gold);
+      font-style: italic;
+      letter-spacing: 3px;
+      margin-top: 10px;
+    }
+
+    .language {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    button {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 10px 24px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    button.active {
+      background: var(--gold);
+      color: #260810;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 18px;
+    }
+
+    article {
+      background: #ffffff06;
+      border: 1px solid #d4af3745;
+      border-radius: 12px;
+      padding: clamp(22px, 5vw, 48px);
+      box-shadow: 0 15px 50px #00000030;
+    }
+
+    h2 {
+      color: var(--gold);
+      font-size: 30px;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    h3 {
+      color: var(--gold);
+      font-size: 21px;
+      margin-top: 35px;
+      border-bottom: 1px solid #d4af3730;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: var(--gold);
+      overflow-wrap: anywhere;
+    }
+
+    .date {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .notice {
+      border: 1px solid var(--gold);
+      padding: 15px;
+      border-radius: 6px;
+      margin: 25px 0;
+    }
+
+    .contact {
+      border: 1px solid #d4af3750;
+      padding: 25px;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid #d4af3730;
+      padding: 30px 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="emblem">CA</div>
+  <h1>Circulus Aureus</h1>
+  <div class="motto">Bibamus Et Vivamus</div>
+
+  <nav class="language" aria-label="Language">
+    <button id="da-button" class="active"
+      aria-pressed="true"
+      onclick="setLanguage('da')">Dansk</button>
+
+    <button id="en-button"
+      aria-pressed="false"
+      onclick="setLanguage('en')">English</button>
+  </nav>
+</header>
+
+<main>
+
+<article id="da">
+
+  <h2>Privatlivspolitik</h2>
+  <p class="date">Udkast – 11. december 2026</p>
+
+  <div class="notice">
+    Denne privatlivspolitik er under udarbejdelse
+    og afventer endelig kontrol af appens databehandling.
+  </div>
+
+  <h3>1. Om Circulus Aureus</h3>
+
+  <p>
+    Circulus Aureus er en medlemsapp udviklet til
+    intern kommunikation, administration og
+    organisering af logens aktiviteter.
+  </p>
+
+  <h3>2. Personoplysninger</h3>
+
+  <p>
+    Afhængigt af hvilke funktioner du anvender,
+    kan appen behandle følgende oplysninger:
+  </p>
+
+  <ul>
+    <li>Navn og e-mailadresse.</li>
+    <li>Bruger-ID og medlemsprofil.</li>
+    <li>Medlemsroller og adgangsrettigheder.</li>
+    <li>Profilbilleder og uploadede medier.</li>
+    <li>Chatbeskeder, opslag og reaktioner.</li>
+    <li>Tilmeldinger til begivenheder.</li>
+    <li>Kontingent, bøder og betalingsstatus.</li>
+    <li>Enhedsidentifikatorer til push-notifikationer.</li>
+    <li>Interaktioner med appens funktioner.</li>
+  </ul>
+
+  <h3>3. Formål med behandlingen</h3>
+
+  <p>Oplysningerne anvendes blandt andet til:</p>
+
+  <ul>
+    <li>Oprettelse og administration af medlemskonti.</li>
+    <li>Login og adgangskontrol.</li>
+    <li>Intern kommunikation mellem medlemmer.</li>
+    <li>Administration af kontingent og bøder.</li>
+    <li>Planlægning af begivenheder.</li>
+    <li>Levering af relevante notifikationer.</li>
+    <li>Drift og sikkerhed af appens funktioner.</li>
+  </ul>
+
+  <h3>4. Tredjepartstjenester</h3>
+
+  <p>
+    Appen anvender Supabase til blandt andet
+    autentifikation, database og filopbevaring
+    samt Expo til push-notifikationer.
+  </p>
+
+  <p>
+    Eksterne betalingsfunktioner kan åbne MobilePay,
+    hvor MobilePays egne vilkår og privatlivspolitik
+    finder anvendelse.
+  </p>
+
+  <p>
+    Den endelige oversigt over databehandlere,
+    behandlingssteder og eventuelle internationale
+    dataoverførsler afventer kontrol.
+  </p>
+
+  <h3>5. Reklamer og sporing</h3>
+
+  <p>
+    Appen er udviklet til intern medlemsbrug
+    og er ikke beregnet til målrettet annoncering
+    eller reklamesporing på tværs af apps
+    og hjemmesider.
+  </p>
+
+  <h3>6. Adgang til oplysninger</h3>
+
+  <p>
+    Medlemsoplysninger kan være tilgængelige
+    for andre medlemmer og administratorer
+    afhængigt af funktion, rolle og adgangsrettigheder.
+  </p>
+
+  <h3>7. Opbevaring og sletning</h3>
+
+  <p>
+    Du kan kontakte os for at anmode om sletning
+    af din konto og dine personoplysninger.
+    Visse oplysninger kan være omfattet af
+    lovpligtige opbevaringskrav.
+  </p>
+
+  <p>
+    De konkrete opbevaringsperioder og procedurer
+    for sletning afventer endelig fastlæggelse.
+  </p>
+
+  <h3>8. Dine rettigheder</h3>
+
+  <p>
+    I henhold til GDPR kan du, afhængigt af
+    omstændighederne, have ret til:
+  </p>
+
+  <ul>
+    <li>Indsigt i dine personoplysninger.</li>
+    <li>Berigtigelse af urigtige oplysninger.</li>
+    <li>Sletning af personoplysninger.</li>
+    <li>Begrænsning af behandling.</li>
+    <li>Indsigelse mod behandling.</li>
+    <li>Dataportabilitet.</li>
+    <li>Tilbagetrækning af eventuelt samtykke.</li>
+  </ul>
+
+  <p>
+    Du har også mulighed for at klage til
+    <a href="https://www.datatilsynet.dk">
+      Datatilsynet
+    </a>.
+  </p>
+
+  <h3>9. Kontosletning</h3>
+
+  <p>
+    Ønsker du at få slettet din konto, kan du
+    sende en e-mail til nedenstående kontaktadresse
+    med emnet "Sletning af konto".
+    Oplys den e-mailadresse, der er tilknyttet
+    din medlemskonto.
+  </p>
+
+  <h3>10. Dataansvarlig og behandlingsgrundlag</h3>
+
+  <p>
+    Identiteten på den dataansvarlige og de konkrete
+    juridiske behandlingsgrundlag skal bekræftes,
+    inden denne politik færdiggøres.
+  </p>
+
+  <div class="contact">
+    <strong>Kontakt Circulus Aureus</strong>
+    <p>
+      Spørgsmål om privatliv, personoplysninger
+      eller kontosletning:
+    </p>
+
+    <a href="mailto:frekopetersen1998@gmail.com">
+      frekopetersen1998@gmail.com
+    </a>
+  </div>
+
+</article>
+
+<article id="en" hidden>
+
+  <h2>Privacy Policy</h2>
+  <p class="date">Draft – December 11, 2026</p>
+
+  <div class="notice">
+    This privacy policy is being prepared and
+    remains subject to verification of the
+    application's data processing practices.
+  </div>
+
+  <h3>1. About Circulus Aureus</h3>
+
+  <p>
+    Circulus Aureus is a membership application
+    designed for internal communication,
+    administration and organisation of lodge activities.
+  </p>
+
+  <h3>2. Personal Data</h3>
+
+  <p>
+    Depending on the features you use,
+    the application may process:
+  </p>
+
+  <ul>
+    <li>Name and email address.</li>
+    <li>User ID and membership profile.</li>
+    <li>Membership roles and access permissions.</li>
+    <li>Profile pictures and uploaded media.</li>
+    <li>Chat messages, posts and reactions.</li>
+    <li>Event participation information.</li>
+    <li>Membership fees, fines and payment status.</li>
+    <li>Device identifiers for push notifications.</li>
+    <li>Interactions with application features.</li>
+  </ul>
+
+  <h3>3. Purpose of Processing</h3>
+
+  <ul>
+    <li>Account creation and administration.</li>
+    <li>Authentication and access control.</li>
+    <li>Internal member communication.</li>
+    <li>Administration of membership fees and fines.</li>
+    <li>Event organisation.</li>
+    <li>Delivery of relevant notifications.</li>
+    <li>Application functionality and security.</li>
+  </ul>
+
+  <h3>4. Third-Party Services</h3>
+
+  <p>
+    The application uses Supabase for authentication,
+    database services and file storage, and Expo
+    for push notifications.
+  </p>
+
+  <p>
+    External payment features may open MobilePay,
+    where MobilePay's own terms and privacy
+    policy apply.
+  </p>
+
+  <p>
+    The complete list of processors, processing
+    locations and international data transfers
+    remains subject to verification.
+  </p>
+
+  <h3>5. Advertising and Tracking</h3>
+
+  <p>
+    The application is designed for internal
+    membership use and is not intended for
+    targeted advertising or advertising-related
+    tracking across applications and websites.
+  </p>
+
+  <h3>6. Access to Information</h3>
+
+  <p>
+    Membership information may be accessible
+    to other members and administrators,
+    depending on functionality, roles and
+    access permissions.
+  </p>
+
+  <h3>7. Data Retention and Deletion</h3>
+
+  <p>
+    You may contact us to request deletion of
+    your account and personal information.
+    Certain records may be subject to legal
+    retention requirements.
+  </p>
+
+  <p>
+    Specific retention periods and deletion
+    procedures remain subject to confirmation.
+  </p>
+
+  <h3>8. Your Privacy Rights</h3>
+
+  <p>
+    Under the GDPR, depending on the circumstances,
+    you may have the right to:
+  </p>
+
+  <ul>
+    <li>Access your personal data.</li>
+    <li>Correct inaccurate information.</li>
+    <li>Request deletion.</li>
+    <li>Restrict processing.</li>
+    <li>Object to processing.</li>
+    <li>Data portability.</li>
+    <li>Withdraw consent where applicable.</li>
+  </ul>
+
+  <p>
+    You may also lodge a complaint with the
+    <a href="https://www.datatilsynet.dk">
+      Danish Data Protection Agency
+    </a>.
+  </p>
+
+  <h3>9. Account Deletion</h3>
+
+  <p>
+    To request account deletion, contact the
+    email address below with the subject
+    "Account Deletion". Include the email
+    address associated with your membership account.
+  </p>
+
+  <h3>10. Data Controller and Legal Basis</h3>
+
+  <p>
+    The identity of the data controller and
+    applicable legal bases for processing
+    must be confirmed before this policy is finalised.
+  </p>
+
+  <div class="contact">
+    <strong>Contact Circulus Aureus</strong>
+    <p>
+      For privacy questions, personal data
+      requests or account deletion:
+    </p>
+
+    <a href="mailto:frekopetersen1998@gmail.com">
+      frekopetersen1998@gmail.com
+    </a>
+  </div>
+
+</article>
+
+</main>
+
+<footer>
+  <div>© 2026 Circulus Aureus</div>
+  <div>Bibamus Et Vivamus</div>
+</footer>
+
+<script>
+  function setLanguage(language) {
+    document.getElementById('da').hidden = language !== 'da';
+    document.getElementById('en').hidden = language !== 'en';
+
+    ['da', 'en'].forEach(function (lang) {
+      const button = document.getElementById(lang + '-button');
+      button.classList.toggle('active', language === lang);
+      button.setAttribute('aria-pressed', language === lang);
+    });
+
+    document.documentElement.lang = language;
+  }
+</script>
+
+</body>
+</html>
